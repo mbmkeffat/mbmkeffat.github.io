@@ -46,8 +46,11 @@ const newestFirst=(a,b)=>(b.published||String(b.year)).localeCompare(a.published
 // Dated activity since 2021. Use only the date precision supported by the record.
 // The website adds journal articles and meeting abstracts from papers automatically.
 const activity = [
+  // Multi-day events are sorted by opening date. Only the month is displayed.
+  {published:'2026-10-12',group:'talks',kind:'Exhibition visit',title:'The Battery Show North America',context:'Huntington Place',place:'Detroit, Michigan, United States',url:'https://www.thebatteryshow.com/about/faqs/'},
+  {published:'2026-07-27',group:'talks',kind:'Poster presentation',title:'DOE Office of Electricity Energy Storage Program Annual Meeting and Peer Review',context:'Presented our team’s results in a poster session at The University of Texas at Dallas and toured the BEACONS battery prototyping facility.',place:'Richardson, Texas, United States',url:'https://doepeerreview.sandia.gov/'},
   {published:'2026-07',group:'awards',kind:'Recognition',title:'Argonne Impact Award',url:'https://www.anl.gov/profile/mohammed-badrt-effat'},
-  {published:'2026-06-26',group:'service',kind:'Volunteering',title:'Family Preview Day',context:'Argonne National Laboratory Open House',place:'Lemont, Illinois, United States',url:'#outreach'},
+  {published:'2026-06-26',group:'outreach',kind:'Volunteering',title:'Family Preview Day',context:'Argonne National Laboratory Open House',place:'Lemont, Illinois, United States',url:'#outreach'},
   {published:'2026-04-14',group:'service',kind:'Conference leadership',title:'Program Chair, 18th AIChE Midwest Regional Conference',context:'Illinois Institute of Technology',place:'Chicago, Illinois, United States',url:'https://www.aiche.org/conferences/midwest-regional-conference/2026'},
   {published:'2026-03',group:'talks',kind:'Invited seminar',title:'Battery electrochemistry and BatPaC at the University of Cincinnati',context:'Department of Aerospace Engineering and Engineering Mechanics',place:'Cincinnati, Ohio, United States',url:'#cincinnati'},
   {published:'2025-04-29',group:'service',kind:'Conference leadership',title:'Session Chair, Energy Storage I',context:'17th AIChE Midwest Regional Conference',place:'Chicago, Illinois, United States',url:'#leadership'},
@@ -62,7 +65,7 @@ const activity = [
   {published:'2022',group:'career',kind:'Appointment',title:'Postdoctoral Researcher at Argonne National Laboratory',place:'Lemont, Illinois, United States',url:'#experience'},
   {published:'2022',group:'career',kind:'Mentoring',title:'Supervised the senior design project for E-JUST’s first electric vehicle prototype',context:'2021–2022 BSc graduation project',place:'New Borg El-Arab, Alexandria, Egypt',url:'#ejust-project'},
   {published:'2022',group:'career',kind:'Mentoring',title:'Design and testing of a passive solar still with a flat-plate collector',context:'BSc graduation project at Assiut University',place:'Assiut, Egypt',url:'#mentoring'},
-  {published:'2021-01',group:'talks',kind:'Industrial training',title:'Boiler operation and energy efficiency',context:'Three-day course for engineers, technicians and plant workers at The Nile Company for Oil & Detergents',place:'Assiut, Egypt',url:'#training'},
+  {published:'2021-01',group:'outreach',kind:'Industrial training',title:'Boiler operation and energy efficiency',context:'Three-day course for engineers, technicians and plant workers at The Nile Company for Oil & Detergents',place:'Assiut, Egypt',url:'#training'},
   {published:'2021',group:'service',kind:'Academic service',title:'Accreditation work for the Mechanical Power Engineering program',context:'Assiut University',place:'Assiut, Egypt',url:'#academic-service'},
   {published:'2021',group:'career',kind:'Teaching',title:'Electrochemical engineering for undergraduate and postgraduate students',context:'Adjunct Assistant Professor at E-JUST',place:'New Borg El-Arab, Alexandria, Egypt',url:'#teaching-heading'},
   {published:'2021',group:'career',kind:'Mentoring',title:'Active cooling for electric vehicle batteries',context:'BSc graduation project at Assiut University',place:'Assiut, Egypt',url:'#mentoring'}

@@ -94,7 +94,7 @@ function collectNews(events,records){
   return entries.sort(newestFirst);
 }
 const newsItems=collectNews(activity,papers);
-const newsGroups=[['','All activity'],['papers','Research papers'],['abstracts','Meeting abstracts'],['talks','Talks & training'],['service','Service & outreach'],['awards','Awards'],['career','Career & mentoring']];
+const newsGroups=[['','All Activity'],['papers','Research Papers'],['abstracts','Meeting Abstracts'],['talks','Talks & Events'],['service','Professional Service'],['outreach','Outreach & Training'],['awards','Awards'],['career','Career & Mentoring']];
 const newsSize=6;
 let newsPage=0,newsGroup='';
 function newsLink(title,url){
