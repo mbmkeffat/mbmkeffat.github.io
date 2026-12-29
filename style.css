@@ -335,6 +335,12 @@ header:focus{outline:none}
 .serviceBody article h4{font:600 18px/1.38 'Segoe UI',Arial,sans-serif;margin:6px 0 0;text-wrap:pretty}
 .serviceBody p{font-size:16px;line-height:1.58;color:var(--muted);margin:8px 0 0;text-wrap:pretty}
 .serviceBody article h4+p{font-size:15px;margin-top:2px}
+#seminars{container-type:inline-size}
+#seminars .seminarLocation{display:block;font-size:15px;line-height:1.5;font-weight:400;color:var(--muted)}
+@container (min-width:510px){
+ #seminars .seminarLocation{display:inline-block}
+ #seminars .seminarLocation::before{content:'·';color:var(--rust);font-weight:600;margin:0 9px 0 4px}
+}
 .serviceBody p.talkTitle{font-style:italic;color:var(--ink)}
 .serviceBody h4.tag{margin:24px 0 0}
 .serviceBody dl{margin-top:17px;gap:17px 12px;grid-template-columns:54px minmax(0,1fr)}
