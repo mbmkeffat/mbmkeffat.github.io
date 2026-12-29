@@ -66,9 +66,86 @@ function monthYear(p){
   const month=Number(p.published?.split('-')[1]);
   return month?new Intl.DateTimeFormat('en-US',{month:'long',year:'numeric'}).format(new Date(p.year,month-1,1)):String(p.year);
 }
-$('notices').innerHTML=newsIds.map(id=>find(papers,id)).filter(Boolean).map(p=>
-  '<article><div class="tag"><time datetime="'+(p.published||p.year)+'">'+monthYear(p)+'</time> &nbsp; / &nbsp; Journal article</div><h3><a href="'+doi(p)+'">'+esc(p.title)+' '+icon('external')+'</a></h3><p>'+esc(p.journal)+'</p></article>'
-).join('');
+function newsPaperLabel(p){
+  if(p.type!=='Journal article')return p.type;
+  const position=p.authors?.findIndex(name=>/^Mohammed (?:B\. )?Effat$/i.test(name.trim()))??-1;
+  if(position<0)return p.type;
+  if(p.authors.length===1)return 'Sole-author journal article';
+  return position===0?'First-author journal article':'Co-authored journal article';
+}
+// Use ISO dates without inventing a day for month-only entries.
+function collectNews(events,records){
+  const entries=[...events], groups=new Map();
+  for(const p of records){
+    if(p.year<2021)continue;
+    const published=p.published||String(p.year);
+    if(p.type==='Meeting abstract'){
+      const key=published+'|'+p.journal;
+      if(!groups.has(key)){
+        const item={published,group:'abstracts',title:p.journal,records:[]};
+        groups.set(key,item);
+        entries.push(item);
+      }
+      groups.get(key).records.push(p);
+    }else if(p.type==='Journal article'||p.type==='Conference paper'){
+      entries.push({published,group:'papers',kind:newsPaperLabel(p),title:p.title,context:p.journal,url:doi(p)});
+    }
+  }
+  return entries.sort(newestFirst);
+}
+const newsItems=collectNews(activity,papers);
+const newsGroups=[['','All activity'],['papers','Research papers'],['abstracts','Meeting abstracts'],['talks','Talks & training'],['service','Service & outreach'],['awards','Awards'],['career','Career & mentoring']];
+const newsSize=6;
+let newsPage=0,newsGroup='';
+function newsLink(title,url){
+  return '<a href="'+esc(url)+'">'+esc(title)+' '+icon(url.startsWith('#')?'down':'external')+'</a>';
+}
+function newsMarkup(item){
+  const date=monthYear({year:Number(item.published.slice(0,4)),published:item.published});
+  const many=item.records?.length>1;
+  const kind=item.records?(many?'Co-authored abstracts':'Meeting abstract'):item.kind;
+  const tag='<div class="tag"><time datetime="'+item.published+'">'+date+'</time><span aria-hidden="true">/</span><span>'+esc(kind)+'</span></div>';
+  let content;
+  if(many){
+    content='<h3>'+esc(item.title)+'</h3><details><summary>View '+item.records.length+' titles</summary><ul>'+
+      item.records.map(p=>'<li>'+newsLink(p.title,doi(p))+'</li>').join('')+'</ul></details>';
+  }else{
+    const p=item.records?.[0];
+    const title=p?p.title:item.title, url=p?doi(p):item.url, context=p?p.journal:item.context;
+    content='<h3>'+newsLink(title,url)+'</h3>';
+    if(context) content+='<p>'+esc(context)+'</p>';
+    if(item.place) content+='<span class="eventPlace">'+esc(item.place)+'</span>';
+  }
+  return '<article data-group="'+item.group+'">'+tag+content+'</article>';
+}
+function renderNews(moveFocus=false){
+  const matches=newsItems.filter(n=>!newsGroup||n.group===newsGroup);
+  const start=newsPage*newsSize;
+  $('notices').innerHTML=matches.slice(start,start+newsSize).map(newsMarkup).join('');
+  for(const b of $('newsFilters').children) b.setAttribute('aria-pressed',String(b.dataset.group===newsGroup));
+  $('newsPages').hidden=matches.length<=newsSize;
+  $('newsPrev').disabled=newsPage===0;
+  $('newsNext').disabled=start+newsSize>=matches.length;
+  $('newsStatus').textContent=(newsPage+1)+' / '+Math.ceil(matches.length/newsSize);
+  if(moveFocus){
+    $('notices').focus({preventScroll:true});
+    $('news').scrollIntoView({block:'start'});
+  }
+}
+for(const [key,label] of newsGroups){
+  if(key&&!newsItems.some(n=>n.group===key))continue;
+  const button=document.createElement('button');
+  button.type='button';
+  button.textContent=label;
+  button.dataset.group=key;
+  button.setAttribute('aria-controls','notices');
+  button.onclick=()=>{newsGroup=key;newsPage=0;renderNews()};
+  $('newsFilters').append(button);
+}
+$('newsPrev').onclick=()=>{newsPage--;renderNews(true)};
+$('newsNext').onclick=()=>{newsPage++;renderNews(true)};
+document.querySelector('#nav a[href="#news"]').addEventListener('click',()=>{newsPage=0;newsGroup='';renderNews()});
+renderNews();
 let area='',collection='',subset=null;
 for (const [label,ids] of materialTopics){
   const button=document.createElement('button');
