@@ -101,7 +101,7 @@ function newsLink(title,url){
   return '<a href="'+esc(url)+'">'+esc(title)+' '+icon(url.startsWith('#')?'down':'external')+'</a>';
 }
 function newsMarkup(item){
-  const date=monthYear({year:Number(item.published.slice(0,4)),published:item.published});
+  const date=item.dateLabel?esc(item.dateLabel):monthYear({year:Number(item.published.slice(0,4)),published:item.published});
   const many=item.records?.length>1;
   const kind=item.records?(many?'Co-authored abstracts':'Meeting abstract'):item.kind;
   const tag='<div class="tag"><time datetime="'+item.published+'">'+date+'</time><span aria-hidden="true">/</span><span>'+esc(kind)+'</span></div>';

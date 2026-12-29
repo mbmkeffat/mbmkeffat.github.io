@@ -165,8 +165,8 @@ h1{font-size:clamp(64px,6.95vw,94px)}
  #news .split{gap:26px}
 }
 @media(max-width:420px){
-  #notices article[data-group="papers"] .tag{flex-direction:column;gap:2px}
-  #notices article[data-group="papers"] .tag [aria-hidden]{display:none}
+  #notices article:is([data-group="papers"],[data-group="career"]) .tag{flex-direction:column;gap:2px}
+  #notices article:is([data-group="papers"],[data-group="career"]) .tag [aria-hidden]{display:none}
 }
 @media(max-width:480px){
  #notices .tag{gap:4px 9px}
