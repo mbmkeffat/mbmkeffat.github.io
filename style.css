@@ -370,3 +370,13 @@ header:focus{outline:none}
  .serviceIndex a span{font-size:14px}
 }
 @media print{.serviceIndex{position:static}.serviceIndex nav{display:none}.serviceBody article,.serviceBody dd{break-inside:avoid}}
+
+.eventPlace{display:flex;align-items:baseline;gap:6px;color:var(--muted);font:400 14px/1.45 "Segoe UI",Arial,sans-serif;margin-top:3px;text-wrap:pretty}
+.eventPlace:before,#seminars .seminarLocation:before,#experience .place:before{content:'';width:12px;height:14px;flex:none;align-self:flex-start;margin-top:3px;background:no-repeat center/contain url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 20' fill='none' stroke='%23ac411c' stroke-width='1.6'%3E%3Cpath d='M8 18S1.7 11.3 1.7 7.5a6.3 6.3 0 1 1 12.6 0C14.3 11.3 8 18 8 18Z'/%3E%3Ccircle cx='8' cy='7.5' r='2.1'/%3E%3C/svg%3E")}
+#experience .place,#seminars .seminarLocation{display:flex;align-items:baseline;gap:6px}
+#seminars .seminarLocation:before{margin:3px 0 0}
+@container (min-width:510px){#seminars .seminarLocation{display:inline-flex;margin-left:9px}}
+.serviceBody dd small:has(.eventPlace){margin-top:5px}
+#education dd:has(.eventPlace) small+small{margin-top:7px}
+@media(max-width:600px){.eventPlace{font-size:14px}.teaching h5 span{white-space:nowrap}}
+
