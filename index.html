@@ -1,0 +1,239 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mohammed B. Effat, PhD · Battery science and engineering</title>
+<meta name="description" content="Mohammed B. Effat’s research on battery modeling, cell and pack design, electrochemistry and techno-economic analysis.">
+<meta property="og:title" content="Mohammed B. Effat · Battery science and engineering">
+<meta property="og:description" content="Physics-based battery modeling, design optimization and techno-economic analysis of energy storage technologies.">
+<meta property="og:type" content="website">
+<link rel="icon" href="mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+<script src="research.js" defer></script>
+<script src="site.js" defer></script>
+</head>
+<body id="top">
+<a class="skip" href="#main">Skip to content</a>
+<header tabindex="-1"><div class="wrap nav">
+<a href="#top" class="logo"><img width="43" height="38" src="mark.svg" alt="">Mohammed B. Effat</a>
+
+<button id="menu" aria-label="Toggle navigation" aria-expanded="false" aria-controls="nav"><i data-i="menu"></i></button>
+<nav id="nav" aria-label="Sections"><a href="#news">News</a><a href="#papers">Publications</a><a href="#experience">Experience</a><a href="#mentoring">Mentoring</a><a href="#service">Talks &amp; Service</a><a href="#education">Education &amp; Honors</a></nav>
+</div></header>
+<main id="main">
+<section class="wrap hero" aria-labelledby="name">
+<div class="bio">
+<div class="eyebrow">Battery science &amp; engineering</div>
+<h1 id="name">Mohammed <br>B. Effat<span>, PhD</span></h1>
+<p class="role">Staff Scientist / Engineer<br><a class="affiliation" href="https://www.anl.gov/profile/mohammed-badrt-effat">Argonne National Laboratory <i data-i="external"></i></a></p>
+<p class="currentWork">I develop and use physics-based models and software tools to predict battery performance and optimize cell and pack designs. My techno-economic analyses examine how battery design choices and manufacturing processes influence performance and cost.</p>
+<p class="doctoralWork">During my PhD, I used atomistic simulations and electrochemical experiments to study solid and quasi‑solid electrolytes.</p>
+<div class="actions"><a class="solid" id="browse" href="#papers">Publications <i data-i="down"></i></a>
+<a class="social" href="https://www.linkedin.com/in/mohammed-b-effat" aria-label="LinkedIn" title="LinkedIn"><i data-i="linkedin"></i></a>
+<a class="social" href="https://scholar.google.com/citations?user=3IpDLfwAAAAJ" aria-label="Google Scholar" title="Google Scholar"><i data-i="scholar"></i></a>
+</div>
+</div>
+
+<section class="explorer" aria-labelledby="scales">
+<div class="scaleHead"><h2 id="scales">From materials to systems</h2><small>Not to scale</small></div>
+<div class="drawing">
+<div id="view-materials" class="scaleView" hidden>
+<img class="crystal" src="art/crystal.webp" alt="Illustrative cubic crystal lattice beside a schematic Nyquist plot of electrochemical impedance.">
+<svg viewBox="0 0 600 360" aria-hidden="true">
+<text x="168" y="326" text-anchor="middle">CRYSTAL LATTICE</text>
+<g class="nyquist">
+<text x="459" y="85" text-anchor="middle">IMPEDANCE</text>
+<path d="M356 119V246H575"/>
+<path class="spectrum" d="M376 246C376 159 502 159 502 246L567 181"/>
+<text x="343" y="117" text-anchor="middle">−Z″</text><text x="574" y="268" text-anchor="end">Z′</text>
+<text x="460" y="326" text-anchor="middle">SCHEMATIC</text>
+</g>
+</svg></div>
+<div id="view-cell" class="scaleView">
+<img src="art/cell.webp" alt="A cylindrical cell cut away to reveal the wound layers inside its steel casing.">
+<svg viewBox="0 0 600 360" aria-hidden="true">
+<text x="18" y="77" text-anchor="start">STEEL CAN</text><path d="M18 87H165L240 162"/><circle cx="240" cy="162" r="4.6"/>
+<text x="582" y="247" text-anchor="end">WOUND LAYERS</text><path d="M582 257H384L322 195"/><circle cx="322" cy="195" r="4.6"/>
+</svg></div>
+<div id="view-module" class="scaleView" hidden>
+<img src="art/module.webp" alt="Cylindrical cells grouped inside a frame and connected by copper busbars.">
+<svg viewBox="0 0 600 360" aria-hidden="true">
+<text x="18" y="56" text-anchor="start">BUSBAR</text><path d="M18 66H136L230 86"/><circle cx="230" cy="86" r="4.6"/>
+<text x="582" y="274" text-anchor="end">FRAME</text><path d="M582 284H489L387 283"/><circle cx="387" cy="283" r="4.6"/>
+</svg></div>
+<div id="view-pack" class="scaleView" hidden>
+<img src="art/pack.webp" alt="An open battery enclosure with six modules and external connectors.">
+<svg viewBox="0 0 600 360" aria-hidden="true">
+<text x="18" y="55" text-anchor="start">MODULES</text><path d="M18 65H135L226 86"/><circle cx="226" cy="86" r="4.6"/>
+<text x="582" y="273" text-anchor="end">ENCLOSURE</text><path d="M582 283H483L429 252"/><circle cx="429" cy="252" r="4.6"/>
+</svg></div>
+</div>
+<div class="scaleStrip" role="group" aria-label="Choose a battery scale">
+<label><input type="radio" name="scale" value="materials" data-topic="Materials &amp; electrochemistry" aria-controls="view-materials"><img src="art/crystal.webp" alt="">Materials</label>
+<label><input type="radio" name="scale" value="cell" data-topic="Cell cooling and heat transfer" aria-controls="view-cell" checked><img src="art/cell.webp" alt="">Cell</label>
+<label><input type="radio" name="scale" value="module" data-topic="Temperature gradients and aging" aria-controls="view-module"><img src="art/module.webp" alt="">Module</label>
+<label><input type="radio" name="scale" value="pack" data-topic="Pack design and cost" aria-controls="view-pack"><img src="art/pack.webp" alt="">Pack</label>
+</div>
+<div class="reading" aria-live="polite" aria-atomic="true"><span id="topic"></span><a id="related" href="#papers"><span id="groupCount"></span> <i data-i="right"></i></a></div>
+</section>
+</section>
+
+<section class="highlights" aria-labelledby="high-title"><div class="wrap">
+<div class="high-head"><h2 id="high-title">Research highlights</h2><a href="#papers">Browse research <i data-i="right"></i></a></div>
+<div class="high-grid">
+<a href="#papers" data-field="Materials &amp; electrochemistry">
+<div class="high-icon"><svg class="materialsIcon" viewBox="0 0 72 40" aria-hidden="true"><path d="M4 10 17 4 30 10V27L17 34 4 27ZM4 10 17 17 30 10M17 17V34M17 4V21L4 27M17 21 30 27"/><g fill="currentColor" stroke="none"><circle cx="4" cy="10" r="2.35"/><circle cx="17" cy="4" r="2.35"/><circle cx="30" cy="10" r="2.35"/><circle cx="17" cy="17" r="2.35"/><circle cx="17" cy="21" r="2.35"/><circle cx="4" cy="27" r="2.35"/><circle cx="17" cy="34" r="2.35"/><circle cx="30" cy="27" r="2.35"/></g><path d="M39 6V32H70M42 32a9 9 0 0 1 18 0l10-10"/></svg><i data-i="right"></i></div>
+<h3>Materials &amp; electrochemistry</h3><p>Ion transport, electrolyte development, impedance and electrode reactions.</p></a>
+<a href="#papers" data-field="Thermal engineering">
+<div class="high-icon"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M6 39h36M13 31c-11-11 7-12 0-23m11 23c-11-11 7-12 0-23m11 23c-11-11 7-12 0-23"/></svg><i data-i="right"></i></div>
+<h3>Thermal engineering</h3><p>Heat transfer, immersion cooling and the effects of temperature on cell aging.</p></a>
+<a href="#papers" data-field="Battery design">
+<div class="high-icon"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M6 14h32v22H6zM38 20h4v10h-4M13 20v10m8-10v10m8-10v10"/></svg><i data-i="right"></i></div>
+<h3>Battery design</h3><p>Cell and pack design, performance optimization and manufacturing economics.</p></a>
+<a href="#papers" data-field="Other energy research">
+<div class="high-icon"><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="32" cy="14" r="6"/><path d="M32 3v2m0 18v2m9-11h3M20 14h3m1-8 2 2m12 12 2 2m0-16-2 2M4 29l12-10 12 10v12H4zm12-10v22M5 29h22m6 5h10m-10 6h10"/></svg><i data-i="right"></i></div>
+<h3>Other energy research</h3><p>Green hydrogen production, solar energy and carbon capture.</p></a>
+</div></div></section>
+
+<section id="news" class="mist"><div class="wrap ruled split">
+<div><div class="eyebrow">Publications &amp; recognition</div><h2>News</h2></div>
+<div class="updates">
+<article><div class="tag"><time datetime="2026">2026</time> &nbsp; / &nbsp; Recognition</div>
+<h3><a href="https://www.anl.gov/profile/mohammed-badrt-effat">Argonne Impact Award <i data-i="external"></i></a></h3>
+</article>
+<div id="notices"></div>
+<article><div class="tag">April 2026 &nbsp; / &nbsp; Professional service</div>
+<h3><a href="https://www.aiche.org/conferences/midwest-regional-conference/2026">Program Chair, 18th AIChE Midwest Regional Conference <i data-i="external"></i></a></h3>
+<p>Illinois Institute of Technology · Chicago, Illinois</p></article>
+</div></div></section>
+<section class="wrap ruled" id="papers" tabindex="-1">
+<div class="heading"><div><div class="eyebrow">Research record</div><h2>Publications</h2></div><a class="under" href="https://scholar.google.com/citations?user=3IpDLfwAAAAJ">Google Scholar <i data-i="external"></i></a></div>
+<p class="indexNote">Each work counts once in the full list. A paper can appear under more than one research area.</p>
+<div class="topics" role="group" aria-label="Filter by research area">
+<button type="button" class="area" aria-pressed="false" data-area="Materials &amp; electrochemistry">
+<svg class="materialsIcon" viewBox="0 0 72 40" aria-hidden="true"><path d="M4 10 17 4 30 10V27L17 34 4 27ZM4 10 17 17 30 10M17 17V34M17 4V21L4 27M17 21 30 27"/><g fill="currentColor" stroke="none"><circle cx="4" cy="10" r="2.35"/><circle cx="17" cy="4" r="2.35"/><circle cx="30" cy="10" r="2.35"/><circle cx="17" cy="17" r="2.35"/><circle cx="17" cy="21" r="2.35"/><circle cx="4" cy="27" r="2.35"/><circle cx="17" cy="34" r="2.35"/><circle cx="30" cy="27" r="2.35"/></g><path d="M39 6V32H70M42 32a9 9 0 0 1 18 0l10-10"/></svg>
+<span>Materials &amp; electrochemistry</span></button>
+<button type="button" class="area" aria-pressed="false" data-area="Thermal engineering">
+<svg viewBox="0 0 48 48" aria-hidden="true"><path d="M6 39h36M13 31c-11-11 7-12 0-23m11 23c-11-11 7-12 0-23m11 23c-11-11 7-12 0-23"/></svg>
+<span>Thermal engineering</span></button>
+<button type="button" class="area" aria-pressed="false" data-area="Battery design">
+<svg viewBox="0 0 48 48" aria-hidden="true"><path d="M6 14h32v22H6zM38 20h4v10h-4M13 20v10m8-10v10m8-10v10"/></svg>
+<span>Battery design</span></button>
+<button type="button" class="area" aria-pressed="false" data-area="Other energy research">
+<svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="32" cy="14" r="6"/><path d="M32 3v2m0 18v2m9-11h3M20 14h3m1-8 2 2m12 12 2 2m0-16-2 2M4 29l12-10 12 10v12H4zm12-10v22M5 29h22m6 5h10m-10 6h10"/></svg>
+<span>Other energy research</span></button>
+</div>
+<div id="collection" hidden><strong id="groupTitle"></strong><button class="reset" type="button" id="unselect">Show all areas</button></div>
+<div id="subfields" hidden role="group" aria-label="Narrow by research topic"></div>
+<div class="kinds" id="kinds" role="group" aria-label="Filter by record type"></div>
+<div class="tools"><label><i data-i="search"></i><input type="search" id="search" placeholder="Topic, title, author, journal, DOI or year" aria-label="Search research records"></label><button class="reset" id="reset" type="button">Clear filters</button></div>
+<div class="resultLine"><div id="results" aria-live="polite"></div></div><div id="list"></div>
+<div class="reveal"><button type="button" id="more" class="solid" aria-controls="list">Show all records</button></div>
+</section>
+
+<section class="mist" id="experience"><div class="wrap ruled split">
+<div><div class="eyebrow">Selected appointments</div><h2>Experience</h2><p>My background spans mechanical engineering, materials science and electrochemistry. My research has ranged from ion transport in solid electrolytes to heat transfer in battery modules and the economics of manufacturing cells and packs.</p>
+<div class="methods"><h3>Research methods &amp; tools</h3>
+<h4>Battery systems &amp; thermal engineering</h4><p>Continuum modeling of electrochemical systems, coupled electrochemical and thermal simulations, computational fluid dynamics and techno-economic analysis.</p>
+<h4>Materials &amp; electrochemistry</h4><p>Density functional theory (DFT) calculations with VASP and <i>ab initio</i> molecular dynamics. Experimental methods include electrolyte formulation, coin and pouch cell assembly, cycling, impedance spectroscopy and cyclic voltammetry.</p>
+<h4>Scientific computing</h4><p>Python, MATLAB and COMSOL Multiphysics.</p></div></div>
+<div class="history">
+<section><h3>Argonne National Laboratory</h3><div class="place">Illinois, United States</div>
+<dl><dt>2025 – present</dt><dd>Staff Scientist / Engineer</dd></dl>
+<p>As a member of Argonne’s <a class="textLink" href="https://www.anl.gov/cse/electrochemical-chemical-TEA/BatPaC">Battery Performance and Cost Model (BatPaC)</a> team, I contribute to the development of BatPaC and use it for <a class="textLink" href="https://www.anl.gov/cse/electrochemical-chemical-TEA">techno-economic analyses</a> of battery designs and manufacturing processes. To support this work, I develop and apply physics-based models and software tools to predict cell performance and compare pack designs. I also use these modeling methods to study other battery technologies, including lead-acid batteries.</p>
+<dl><dt>2022 – 2024</dt><dd>Postdoctoral Researcher</dd></dl>
+<p>I developed a COMSOL Multiphysics workflow for the thermal design of lithium-ion battery modules. I coupled electrochemical, thermal and electrical models to study how <a class="textLink" href="https://doi.org/10.1016/j.applthermaleng.2025.126639">temperature differences between cells</a> affect aging and module performance.</p>
+<p>For lead-acid batteries, I developed a continuum model of <a class="textLink" href="https://doi.org/10.1149/1945-7111/adaaa4">lead sulfate nucleation and growth</a> to study how discharge rate and acid concentration affect the passivation of lead electrodes.</p>
+</section>
+<section><h3>Assiut University</h3><div class="place">Assiut, Egypt</div>
+<dl><dt>2020 – 2022</dt><dd>Assistant Professor<small>Department of Mechanical Power Engineering</small></dd></dl>
+<p>I taught undergraduate and postgraduate courses and developed the department’s first course in electrochemical engineering. I supervised MSc theses and senior design projects in battery thermal management and renewable energy.</p>
+<p>As principal investigator, I secured funding from Egypt’s Academy of Scientific Research and Technology (ASRT) to study active cooling for electric vehicle batteries. I also coordinated the department’s communications with QAA and ABET on program accreditation.</p></section>
+<section><h3>Egypt-Japan University of Science and Technology (E-JUST)</h3><div class="place">Egypt</div>
+<dl><dt>2021 – 2022</dt><dd>Adjunct Assistant Professor<small>Department of Energy Resources Engineering</small></dd></dl>
+<p>I taught a new course in electrochemical engineering to undergraduate and postgraduate students. I also supervised the department’s first graduating class on its <a href="#ejust-project" class="textLink">senior design project</a> and guided students through thesis writing.</p></section>
+<section><h3>Hong Kong University of Science and Technology (HKUST)</h3><div class="place">Hong Kong</div>
+<dl><dt>2019 – 2020</dt><dd>Postdoctoral Fellow<small>Department of Mechanical and Aerospace Engineering</small></dd></dl>
+<p>I developed quasi-solid-state electrolytes and characterized their electrochemical properties. I balanced LTO/NMC cells and tested their performance with these electrolytes.</p>
+<dl><dt>2015 – 2019</dt><dd>Doctoral researcher</dd></dl>
+<p>I used atomistic simulations to study ion transport in solid conductors. I developed and tested electrolytes for lithium metal batteries, including <a class="textLink" href="https://doi.org/10.1016/j.jpowsour.2019.226802">succinonitrile-based formulations</a>. I also used <a class="textLink" href="https://doi.org/10.1016/j.electacta.2017.07.050">Bayesian regularization</a> to deconvolve electrochemical impedance spectroscopy (EIS) data and recover the distribution of relaxation times (DRT).</p></section>
+<section><h3>Assiut Microfluidics Laboratory</h3><div class="place">Assiut University, Egypt</div>
+<dl><dt>2015</dt><dd>Research Assistant <small>Part-time</small></dd></dl>
+<p>I used computational fluid dynamics to study <a class="textLink" href="https://doi.org/10.1115/IMECE2015-52931">multilayer microchannel heat sinks</a> for electronics cooling.</p></section>
+</div>
+<section class="teaching" aria-labelledby="teaching-heading">
+<h3 id="teaching-heading">Teaching experience</h3>
+<h4>Lecturer</h4>
+<h5>Assiut University <span>2020–2022</span></h5>
+<p>Postgraduate courses included Introduction to Electrochemical Engineering and Advanced Engineering Mathematics I.</p>
+<details><summary>Undergraduate courses taught</summary><ul><li>Air Conditioning Systems</li><li>Design of Industrial Furnaces</li><li>Fault Diagnostics in Mechanical Systems</li><li>Fluid Mechanics I</li><li>Machine Construction</li><li>Measurements and Mechanical Power Laboratories</li><li>Mechanical Power Laboratories</li><li>Pumps, Valves, and Pipe Networks</li><li>Thermal-Fluid Engineering</li><li>Thermodynamics I</li></ul></details>
+<h5>E-JUST <span>Fall 2021</span></h5>
+<p>Introduction to Electrochemical Engineering · Undergraduate and postgraduate</p>
+<h4>Teaching assistant</h4>
+<h5>HKUST <span>2017 and 2019</span></h5>
+<p>I demonstrated experiments in mechanical engineering labs and graded coursework for <i>Energy Systems in a Sustainable World</i>.</p>
+<h5>Assiut University <span>2010–2015</span></h5>
+<p>I led tutorials, worked through engineering problems with students and graded assignments.</p>
+<details><summary>Undergraduate courses supported</summary><ul><li>Cooling of Electronic Components</li><li>Design of Industrial Furnaces</li><li>Drawing Using AutoCAD</li><li>Engineering Drawing</li><li>Engineering Economy</li><li>Environmental Engineering</li><li>Heat Exchangers</li><li>Heat Transfer</li><li>Technical Report Writing</li><li>Thermodynamics I</li></ul></details>
+</section>
+</div></section>
+<section class="wrap ruled" id="mentoring" aria-labelledby="mentoring-heading">
+<div class="eyebrow">Student research and design</div>
+<h2 id="mentoring-heading">Mentoring &amp; supervision</h2>
+<div class="mentoringColumns">
+<section>
+<h3>MSc theses</h3>
+<article><div class="tag">Assiut University</div><h4>Thermal management of lithium-ion batteries</h4><p>Supervised a study of immersion cooling for prismatic lithium-ion cells.</p></article>
+<article><div class="tag">Assiut University</div><h4>Solar-powered hydrogen production</h4><p>Supervised a study of solar-powered alkaline electrolysis using a system model developed in TRNSYS.</p></article>
+</section>
+<section><h3>BSc graduation projects</h3>
+<article id="ejust-project"><div class="tag">2021–2022 &nbsp; / &nbsp; E-JUST</div><h4>The university’s first electric vehicle prototype</h4><p>Supervised the design team and guided students in sizing the battery pack and sourcing components.</p></article>
+<article><div class="tag">2021–2022 &nbsp; / &nbsp; Assiut University</div><h4>Design and testing of a passive solar still with a flat-plate collector</h4></article>
+<article><div class="tag">2020–2021 &nbsp; / &nbsp; Assiut University</div><h4>Active cooling for electric vehicle batteries</h4><p>Supervised 12 students who used computational fluid dynamics to design an air-cooled lithium-ion battery module. An experimental prototype of the module was built with 2021–2022 funding from Egypt’s Academy of Scientific Research and Technology (ASRT).</p></article>
+<article><div class="tag">2014–2015 &nbsp; / &nbsp; Assiut University</div><h4>Design, fabrication and testing of a microchannel heat sink for an electronic chip</h4></article>
+<article><div class="tag">2012–2013 &nbsp; / &nbsp; Assiut University</div><h4>Performance of a solar photovoltaic module cooled by an air duct</h4></article>
+</section>
+</div>
+</section>
+<section class="wrap ruled split service" id="service">
+<div><div class="eyebrow">Scientific community</div><h2>Talks &amp; service</h2>
+<section class="reviews" aria-labelledby="reviewTitle">
+<h3 id="reviewTitle">Peer reviewer for</h3>
+<ul>
+<li>Journal of Power Sources</li>
+<li>Journal of Materials Chemistry A</li>
+<li>eTransportation</li>
+<li>International Journal of Hydrogen Energy</li>
+<li>Energy Advances</li>
+<li>Environmental Science: Nano</li>
+<li>Frontiers in Chemical Engineering</li>
+<li>Frontiers in Energy Research</li>
+</ul>
+<a class="textLink" href="https://orcid.org/0000-0001-6320-1895">ORCID profile <i data-i="external"></i></a>
+</section></div>
+<div class="history"><section id="cincinnati"><div class="eyebrow">Invited seminar</div>
+<h3>University of Cincinnati</h3>
+<div class="place">Department of Aerospace Engineering</div>
+<p>I discussed the fundamentals of battery electrochemistry and how researchers can use BatPaC to guide academic research.</p></section>
+<section><h3>Conference leadership</h3>
+<dl>
+<dt>2026</dt><dd><a class="textLink" href="https://www.aiche.org/conferences/midwest-regional-conference/2026">Program Chair</a><small>18th AIChE Midwest Regional Conference · Chicago</small></dd>
+<dt>2025</dt><dd><a class="textLink" href="https://www.aiche.org/sites/default/files/community/aiche-community-site-files/3548831/mrc20254-20-25v3programbook.pdf#page=31">Session Chair · Energy Storage I</a><small>17th AIChE Midwest Regional Conference</small></dd>
+<dt>2024</dt><dd><a class="textLink" href="https://www.aiche.org/sites/default/files/media/document/16th_mrc_program_book_2024_3-1-24_final2.pdf#page=17">Session Chair · Machine Learning &amp; Optimization</a><small>16th AIChE Midwest Regional Conference · Chicago</small></dd>
+<dt>2024</dt><dd>Session Chair · Large Scale Systems<small>245th Electrochemical Society Meeting · San Francisco</small></dd>
+</dl></section></div></section>
+<section class="wrap ruled split" id="education">
+<div><div class="eyebrow">Background</div><h2>Education<br>&amp; honors</h2></div>
+<div class="history short">
+<section><h3>Education</h3>
+<dl><dt>2019</dt><dd>PhD in Mechanical Engineering<small>Hong Kong University of Science and Technology</small><small><a class="textLink" href="https://researchportal.hkust.edu.hk/en/studentTheses/solid-and-quasi-solid-electrolytes-for-lithium-metal-batteries-th/">Thesis on solid and quasi-solid electrolytes for lithium metal batteries</a></small></dd>
+<dt>2014</dt><dd>MSc in Mechanical Engineering<small>Assiut University, Egypt</small><small>Mathematical modeling of CO₂ enrichment, capture and use in commercial greenhouses</small></dd>
+<dt>2008</dt><dd>BSc in Mechanical Engineering<small>Assiut University, Egypt</small><small>Graduation project on radiant cooling panels for air conditioning</small></dd></dl></section>
+<section><h3>Selected honors</h3><dl><dt>2026</dt><dd>Argonne Impact Award</dd><dt>2024</dt><dd>Argonne Commercialization Excellence Award</dd><dt>2016</dt><dd>Research Travel Grant<small>Solid State Ionics Conference · Padua, Italy</small></dd><dt>2015</dt><dd>Hong Kong PhD Fellowship</dd><dt>2006</dt><dd>Prof. Dr. Yehia El-Said Award<small>Assiut University</small></dd></dl></section>
+</div></section>
+</main>
+<a id="backTop" href="#top" aria-label="Back to top and navigation" hidden><span class="topLabel">Back to </span>Top <span aria-hidden="true">↑</span></a>
+<footer><div class="wrap"><div class="signature"><img src="mark.svg" width="36" height="33" alt=""><p>© 2026 Mohammed B. Effat · Personal website</p></div><div class="out"><a href="https://www.linkedin.com/in/mohammed-b-effat">LinkedIn <i data-i="external"></i></a><a href="#top">Top ↑</a></div></div></footer>
+<noscript>Enable JavaScript to browse the publication list. The Google Scholar link opens my publication record.</noscript>
+</body></html>
