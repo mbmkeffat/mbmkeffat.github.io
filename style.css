@@ -316,3 +316,51 @@ header:focus{outline:none}
   .mentoringColumns{grid-template-columns:1fr;gap:26px}
   #mentoring h2{font-size:clamp(32px,7vw,46px)}
 }
+
+/* Talks and professional service */
+.service{display:grid;grid-template-columns:minmax(0,.82fr) minmax(0,1.42fr);gap:8%;align-items:start}
+.service h2{max-width:none}
+.serviceIndex nav{margin-top:28px;display:grid;gap:26px}
+.serviceIndex h3{font:600 12px/1.45 var(--mono);letter-spacing:.9px;text-transform:uppercase;color:var(--rust);padding-bottom:9px;border-bottom:1px solid #b9c8c8;text-wrap:balance}
+.serviceIndex a{display:flex;justify-content:space-between;align-items:center;gap:12px;font-size:15px;font-weight:500;line-height:1.42;border-bottom:1px solid #cbd3d0;padding:10px 0}
+.serviceIndex a span{color:var(--rust);font-family:Arial,sans-serif;font-size:18px}
+.serviceIndex a:hover,.serviceIndex a:focus-visible{color:var(--rust)}
+@media(min-width:891px) and (min-height:660px){.serviceIndex{position:sticky;top:36px}}
+.serviceGroup>section{scroll-margin-top:12px;min-width:0}
+.serviceGroup>section+section{border-top:1px solid #b9c8c8;margin-top:34px;padding-top:28px}
+.serviceGroup+.serviceGroup{border-top:2px solid var(--ink);margin-top:40px;padding-top:34px}
+.serviceBody h3{font-size:clamp(26px,2.35vw,34px);line-height:1.12}
+.serviceBody article{margin-top:20px}
+.serviceBody article+article{border-top:1px solid #dce0d9;padding-top:19px;margin-top:20px}
+.serviceBody article h4{font:600 18px/1.38 'Segoe UI',Arial,sans-serif;margin:6px 0 0;text-wrap:pretty}
+.serviceBody p{font-size:16px;line-height:1.58;color:var(--muted);margin:8px 0 0;text-wrap:pretty}
+.serviceBody article h4+p{font-size:15px;margin-top:2px}
+.serviceBody p.talkTitle{font-style:italic;color:var(--ink)}
+.serviceBody h4.tag{margin:24px 0 0}
+.serviceBody dl{margin-top:17px;gap:17px 12px;grid-template-columns:54px minmax(0,1fr)}
+.serviceBody dd{line-height:1.45;text-wrap:pretty}
+.serviceBody dt{font-size:14px;padding-top:1px}
+.serviceBody dd small{font-size:15px;line-height:1.45}
+.serviceBody dd ul{margin:0 0 6px;padding:0 0 0 16px}
+.serviceBody dd li+li{margin-top:7px}
+.serviceBody dd li::marker{color:var(--rust)}
+#academic-service article p{font-size:16px;margin-top:8px}
+.serviceBody .reviews ul{display:grid;grid-template-columns:1fr 1fr;column-gap:18px;margin:11px 0 15px}
+.serviceBody .reviews a{font-size:15px}
+@media(max-width:890px){
+ .service{grid-template-columns:1fr;gap:36px}
+ .serviceIndex nav{margin-top:24px;grid-template-columns:1fr 1fr;gap:24px}
+ .serviceIndex a{font-size:14px;padding:11px 0}
+}
+@media(max-width:600px){
+ .serviceBody .reviews ul{grid-template-columns:1fr}
+ .serviceBody dl{grid-template-columns:44px minmax(0,1fr);gap:18px 7px}
+ .serviceBody dd,.serviceBody p,.serviceBody dd small{font-size:15px}
+ .serviceBody dd small{font-size:14px}
+ .serviceBody article h4{font-size:17px}
+ .serviceIndex nav{grid-template-columns:1fr;gap:22px}
+ .serviceIndex h3{font-size:11px;letter-spacing:.7px}
+ .serviceIndex a{font-size:14px;gap:5px;padding:9px 0}
+ .serviceIndex a span{font-size:14px}
+}
+@media print{.serviceIndex{position:static}.serviceIndex nav{display:none}.serviceBody article,.serviceBody dd{break-inside:avoid}}
